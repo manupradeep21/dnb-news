@@ -1,7 +1,7 @@
 {
  "meta": {
   "last": "2026-12-13",
-  "note": "2 new items today"
+  "note": "3 new items today"
  },
  "items": [
   {
@@ -41,6 +41,18 @@
    "x": "A new WHO report warns that a widening gap in public financing for health, worsened by cuts in international aid, puts progress towards universal health coverage at risk. Released ahead of UHC Day (12 December 2026), theme 'Affordable health care, right here, right now!'"
   },
   {
+   "id": "2026-12-11-drc-ebola-13000",
+   "cat": "outbreak",
+   "dt": "2026-12-11",
+   "ex": "Ebola/viral haemorrhagic fevers, case fatality rate, outbreak investigation, IHR 2005 and PHEIC, point-of-entry surveillance, health in humanitarian emergencies.",
+   "h": "Ebola (Bundibugyo) outbreak in DR Congo passes 13,000 confirmed cases",
+   "link": "https://news.un.org/en/story/2026/12/1168991",
+   "sig": "Shows how conflict and attacks on health facilities can defeat outbreak control, and keeps Ebola on India's point-of-entry screening and IHR preparedness agenda.",
+   "src": "UN News",
+   "st": "outbreak alert",
+   "x": "Congolese health authorities have recorded 13,037 confirmed cases and 6,495 deaths since the outbreak began in May 2026, a case fatality rate of nearly 50%. Over 80 new cases were reported in 24 hours (41 North Kivu, 39 Ituri, 1 Tshopo); Ituri and North Kivu account for 98% of new infections and 94% of all cases, while 19 health zones have gone 42 days or more without a new case. WHO Director-General Tedros called for a six-month humanitarian truce, saying insecurity, more than funding or vaccines, is now the main obstacle to containment."
+  },
+  {
    "id": "2026-12-09-nipah-telangana",
    "cat": "outbreak",
    "dt": "2026-12-09",
@@ -50,7 +62,7 @@
    "sig": "First Nipah outbreak in Telangana, with a new suspected route (palm toddy) — a live example of zoonotic spillover, contact tracing and hospital infection control.",
    "src": "Telangana Today (Telangana DPHFW bulletin)",
    "st": "outbreak alert",
-   "x": "Telangana's public health directorate reported six confirmed Nipah cases, including five deaths, in Jagtial and Karimnagar districts by 9 December, one of them a health worker. Palm toddy possibly contaminated by fruit bats at a gathering in Jagtial last month is the suspected source. Update 12 December (state bulletin): a seventh case was confirmed, a woman in institutional quarantine in Karimnagar since 8 December; no new deaths were reported that day. 307 people have been tested (300 negative), and 579 contacts are under surveillance (299 home quarantine, 280 hospital isolation). A central outbreak response team and a mobile laboratory near Hyderabad have been deployed."
+   "x": "Telangana's public health directorate reported six confirmed Nipah cases, including five deaths, in Jagtial and Karimnagar districts by 9 December, one of them a health worker. Palm toddy possibly contaminated by fruit bats at a gathering in Jagtial last month is the suspected source. Update 12 December (state bulletin): a seventh case was confirmed, a woman in institutional quarantine in Karimnagar since 8 December; no new deaths were reported that day. 307 people have been tested (300 negative), and 579 contacts are under surveillance (299 home quarantine, 280 hospital isolation). A central outbreak response team and a mobile laboratory near Hyderabad have been deployed. Update 13 December: Haryana is investigating the deaths of three Sirsa residents who fell ill on 8 December while returning from Kagaznagar, Telangana; all 19 samples tested in Sirsa were negative for Nipah and no Nipah infection has been confirmed in Haryana, which has issued an advisory and set up district control rooms and helplines (The News Minute)."
   },
   {
    "id": "2026-12-09-stem-cell-autism",
