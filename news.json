@@ -1,11 +1,116 @@
-{"meta":{"last":"2026-12-13","note":"2 new items today"},"items":[
-{"cat":"india","dt":"2026-12-12","ex":"Health financing, National Health Accounts, OOPE and catastrophic expenditure, PM-JAY, Ayushman Arogya Mandirs, NHM, UHC.","h":"Health Ministry links public health spending to poverty reduction; OOPE share down to 42.7%","link":"https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348773&reg=48&lang=2","sig":"Latest official figures on government health spending and OOPE, the main measures of financial protection under UHC.","src":"PIB (MoHFW)","st":"report","x":"Citing World Bank figures, the Ministry said about 49.6 crore people moved out of moderate poverty between 2011 and 2023 (poverty rate 57.7% to 16.1%). Government health expenditure rose from ₹1.30 lakh crore (2013–14) to ₹4.14 lakh crore (2023–24), per capita ₹1,042 to ₹2,959, while out-of-pocket expenditure fell from 64.2% to 42.7% of total health expenditure. PM-JAY figures: 14.19 crore hospital admissions, 50.19 crore Ayushman Cards (as of 11 December 2026), 39,758 empanelled hospitals; over 1.87 lakh Ayushman Arogya Mandirs."},
-{"cat":"global","dt":"2026-12-11","ex":"Sepsis, hospital infection control, AMR, emergency and critical care, quality of care, evidence-based guidelines (GRADE).","h":"WHO publishes guidelines on the clinical management of sepsis","link":"https://www.who.int/publications/i/item/9789240127418","sig":"Gives low- and middle-income countries, where WHO says the sepsis burden is highest, a standard for early sepsis care.","src":"WHO","st":"new policy","x":"WHO released evidence-based guidelines, developed with GRADE methodology, for adults and children with sepsis and septic shock. They focus on the first 48 hours of inpatient care: IV fluids, circulation monitoring, vasopressors, blood transfusion and selected adjunctive treatments. They are written for resource-limited settings, from primary health care to critical care."},
-{"cat":"global","dt":"2026-12-11","ex":"Health financing, UHC, National Health Accounts, OOPE.","h":"WHO report: high-income countries spend over 300 times more on health per person than low-income countries","link":"https://who.int/news/item/11-12-2026-high-income-countries-spend-over-300-times-more-on-health-per-person-than-low-income-countries-new-who-report","sig":"Public financing and out-of-pocket spending are the core levers of financial protection.","src":"WHO","st":"report","x":"A new WHO report warns that a widening gap in public financing for health, worsened by cuts in international aid, puts progress towards universal health coverage at risk. Released ahead of UHC Day (12 December 2026), theme 'Affordable health care, right here, right now!'"},
-{"cat":"outbreak","dt":"2026-12-09","ex":"Nipah virus, outbreak investigation steps, contact tracing, One Health, IDSP/IHIP response.","h":"Nipah virus outbreak in Telangana: seven confirmed cases","link":"https://telanganatoday.com/nipah-tally-rises-to-seven","sig":"First Nipah outbreak in Telangana, with a new suspected route (palm toddy) — a live example of zoonotic spillover, contact tracing and hospital infection control.","src":"Telangana Today (Telangana DPHFW bulletin)","st":"outbreak alert","x":"Telangana's public health directorate reported six confirmed Nipah cases, including five deaths, in Jagtial and Karimnagar districts by 9 December, one of them a health worker. Palm toddy possibly contaminated by fruit bats at a gathering in Jagtial last month is the suspected source. Update 12 December (state bulletin): a seventh case was confirmed, a woman in institutional quarantine in Karimnagar since 8 December; no new deaths were reported that day. 307 people have been tested (300 negative), and 579 contacts are under surveillance (299 home quarantine, 280 hospital isolation). A central outbreak response team and a mobile laboratory near Hyderabad have been deployed."},
-{"cat":"india","dt":"2026-12-09","ex":"Medical ethics, regulation of clinical research, autism.","h":"MoHFW orders registration of facilities that gave stem-cell therapy for autism","link":"https://www.deccanherald.com/health/healthcare/centre-seeks-details-of-clinics-who-gave-stem-cell-therapy-to-people-with-autism-before-january-2026-4248186","sig":"Regulation of unproven therapies and patient safety.","src":"Deccan Herald","st":"new policy","x":"A public notice requires identification and registration of facilities and people who received stem-cell therapy for autism spectrum disorder before 30 January 2026, with medical records preserved. Registration is not approval of the therapy as routine care."},
-{"cat":"data","dt":"2026-12-09","ex":"Malaria epidemiology, NCVBDC, elimination framework.","h":"World Malaria Report 2026: 287 million cases and 634,000 deaths in 2025","link":"https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows","sig":"Latest global baseline for malaria elimination targets, including India's 2030 goal.","src":"WHO","st":"report","x":"WHO estimates 287 million malaria cases and 634,000 deaths worldwide in 2025; children under 5 accounted for about 73% of deaths. Conflicts, extreme weather, biological threats and financing gaps are slowing progress."},
-{"cat":"india","dt":"2026-12-08","ex":"Human resources for health, ABDM registries.","h":"'Swasthya Sangam' digital registration for allied and healthcare professionals launched","link":"https://ddindia.co.in/tag/j-p-nadda/","sig":"Builds the health workforce registry under the NCAHP Act and the digital health ecosystem.","src":"DD India","st":"implementation update","x":"The Union Health Minister launched a digital system to register allied and healthcare professionals, reported to cover about 40 lakh workers."},
-{"cat":"global","dt":"2026-12-08","ex":"Environmental sanitation, diarrhoeal disease, Swachh Bharat, Jal Jeevan Mission.","h":"WHO: water, sanitation and hygiene improvements saved 3.8 million lives since 2000","link":"https://www.who.int/","sig":"Evidence for WASH as a core public health intervention.","src":"WHO","st":"report","x":"WHO reports that WASH improvements have saved an estimated 3.8 million lives since 2000, while the most vulnerable still bear the greatest burden."},
-{"cat":"global","dt":"2026-12-02","ex":"Trachoma, SAFE strategy, NPCBVI, NTD elimination.","h":"Namibia validated for eliminating trachoma as a public health problem","link":"https://www.who.int/","sig":"Shows the SAFE strategy working towards global NTD targets.","src":"WHO","st":"completed","x":"WHO validated Namibia's elimination of trachoma as a public health problem. India received the same validation in October 2024."}
-]}
+{
+ "meta": {
+  "last": "2026-12-13",
+  "note": "2 new items today"
+ },
+ "items": [
+  {
+   "id": "2026-12-12-health-spending-poverty",
+   "cat": "india",
+   "dt": "2026-12-12",
+   "ex": "Health financing, National Health Accounts, OOPE and catastrophic expenditure, PM-JAY, Ayushman Arogya Mandirs, NHM, UHC.",
+   "h": "Health Ministry links public health spending to poverty reduction; OOPE share down to 42.7%",
+   "link": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348773&reg=48&lang=2",
+   "sig": "Latest official figures on government health spending and OOPE, the main measures of financial protection under UHC.",
+   "src": "PIB (MoHFW)",
+   "st": "report",
+   "x": "Citing World Bank figures, the Ministry said about 49.6 crore people moved out of moderate poverty between 2011 and 2023 (poverty rate 57.7% to 16.1%). Government health expenditure rose from ₹1.30 lakh crore (2013–14) to ₹4.14 lakh crore (2023–24), per capita ₹1,042 to ₹2,959, while out-of-pocket expenditure fell from 64.2% to 42.7% of total health expenditure. PM-JAY figures: 14.19 crore hospital admissions, 50.19 crore Ayushman Cards (as of 11 December 2026), 39,758 empanelled hospitals; over 1.87 lakh Ayushman Arogya Mandirs."
+  },
+  {
+   "id": "2026-12-11-who-sepsis-guidelines",
+   "cat": "global",
+   "dt": "2026-12-11",
+   "ex": "Sepsis, hospital infection control, AMR, emergency and critical care, quality of care, evidence-based guidelines (GRADE).",
+   "h": "WHO publishes guidelines on the clinical management of sepsis",
+   "link": "https://www.who.int/publications/i/item/9789240127418",
+   "sig": "Gives low- and middle-income countries, where WHO says the sepsis burden is highest, a standard for early sepsis care.",
+   "src": "WHO",
+   "st": "new policy",
+   "x": "WHO released evidence-based guidelines, developed with GRADE methodology, for adults and children with sepsis and septic shock. They focus on the first 48 hours of inpatient care: IV fluids, circulation monitoring, vasopressors, blood transfusion and selected adjunctive treatments. They are written for resource-limited settings, from primary health care to critical care."
+  },
+  {
+   "id": "2026-12-11-who-health-financing",
+   "cat": "global",
+   "dt": "2026-12-11",
+   "ex": "Health financing, UHC, National Health Accounts, OOPE.",
+   "h": "WHO report: high-income countries spend over 300 times more on health per person than low-income countries",
+   "link": "https://who.int/news/item/11-12-2026-high-income-countries-spend-over-300-times-more-on-health-per-person-than-low-income-countries-new-who-report",
+   "sig": "Public financing and out-of-pocket spending are the core levers of financial protection.",
+   "src": "WHO",
+   "st": "report",
+   "x": "A new WHO report warns that a widening gap in public financing for health, worsened by cuts in international aid, puts progress towards universal health coverage at risk. Released ahead of UHC Day (12 December 2026), theme 'Affordable health care, right here, right now!'"
+  },
+  {
+   "id": "2026-12-09-nipah-telangana",
+   "cat": "outbreak",
+   "dt": "2026-12-09",
+   "ex": "Nipah virus, outbreak investigation steps, contact tracing, One Health, IDSP/IHIP response.",
+   "h": "Nipah virus outbreak in Telangana: seven confirmed cases",
+   "link": "https://telanganatoday.com/nipah-tally-rises-to-seven",
+   "sig": "First Nipah outbreak in Telangana, with a new suspected route (palm toddy) — a live example of zoonotic spillover, contact tracing and hospital infection control.",
+   "src": "Telangana Today (Telangana DPHFW bulletin)",
+   "st": "outbreak alert",
+   "x": "Telangana's public health directorate reported six confirmed Nipah cases, including five deaths, in Jagtial and Karimnagar districts by 9 December, one of them a health worker. Palm toddy possibly contaminated by fruit bats at a gathering in Jagtial last month is the suspected source. Update 12 December (state bulletin): a seventh case was confirmed, a woman in institutional quarantine in Karimnagar since 8 December; no new deaths were reported that day. 307 people have been tested (300 negative), and 579 contacts are under surveillance (299 home quarantine, 280 hospital isolation). A central outbreak response team and a mobile laboratory near Hyderabad have been deployed."
+  },
+  {
+   "id": "2026-12-09-stem-cell-autism",
+   "cat": "india",
+   "dt": "2026-12-09",
+   "ex": "Medical ethics, regulation of clinical research, autism.",
+   "h": "MoHFW orders registration of facilities that gave stem-cell therapy for autism",
+   "link": "https://www.deccanherald.com/health/healthcare/centre-seeks-details-of-clinics-who-gave-stem-cell-therapy-to-people-with-autism-before-january-2026-4248186",
+   "sig": "Regulation of unproven therapies and patient safety.",
+   "src": "Deccan Herald",
+   "st": "new policy",
+   "x": "A public notice requires identification and registration of facilities and people who received stem-cell therapy for autism spectrum disorder before 30 January 2026, with medical records preserved. Registration is not approval of the therapy as routine care."
+  },
+  {
+   "id": "2026-12-09-world-malaria-report",
+   "cat": "data",
+   "dt": "2026-12-09",
+   "ex": "Malaria epidemiology, NCVBDC, elimination framework.",
+   "h": "World Malaria Report 2026: 287 million cases and 634,000 deaths in 2025",
+   "link": "https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
+   "sig": "Latest global baseline for malaria elimination targets, including India's 2030 goal.",
+   "src": "WHO",
+   "st": "report",
+   "x": "WHO estimates 287 million malaria cases and 634,000 deaths worldwide in 2025; children under 5 accounted for about 73% of deaths. Conflicts, extreme weather, biological threats and financing gaps are slowing progress."
+  },
+  {
+   "id": "2026-12-08-swasthya-sangam",
+   "cat": "india",
+   "dt": "2026-12-08",
+   "ex": "Human resources for health, ABDM registries.",
+   "h": "'Swasthya Sangam' digital registration for allied and healthcare professionals launched",
+   "link": "https://ddindia.co.in/tag/j-p-nadda/",
+   "sig": "Builds the health workforce registry under the NCAHP Act and the digital health ecosystem.",
+   "src": "DD India",
+   "st": "implementation update",
+   "x": "The Union Health Minister launched a digital system to register allied and healthcare professionals, reported to cover about 40 lakh workers."
+  },
+  {
+   "id": "2026-12-08-who-wash-lives",
+   "cat": "global",
+   "dt": "2026-12-08",
+   "ex": "Environmental sanitation, diarrhoeal disease, Swachh Bharat, Jal Jeevan Mission.",
+   "h": "WHO: water, sanitation and hygiene improvements saved 3.8 million lives since 2000",
+   "link": "https://www.who.int/",
+   "sig": "Evidence for WASH as a core public health intervention.",
+   "src": "WHO",
+   "st": "report",
+   "x": "WHO reports that WASH improvements have saved an estimated 3.8 million lives since 2000, while the most vulnerable still bear the greatest burden."
+  },
+  {
+   "id": "2026-12-02-namibia-trachoma",
+   "cat": "global",
+   "dt": "2026-12-02",
+   "ex": "Trachoma, SAFE strategy, NPCBVI, NTD elimination.",
+   "h": "Namibia validated for eliminating trachoma as a public health problem",
+   "link": "https://www.who.int/",
+   "sig": "Shows the SAFE strategy working towards global NTD targets.",
+   "src": "WHO",
+   "st": "completed",
+   "x": "WHO validated Namibia's elimination of trachoma as a public health problem. India received the same validation in October 2024."
+  }
+ ]
+}
