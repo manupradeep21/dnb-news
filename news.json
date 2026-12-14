@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last": "2026-12-13",
-  "note": "3 new items today"
+  "last": "2026-12-14",
+  "note": "1 new item today"
  },
  "items": [
   {
@@ -15,6 +15,18 @@
    "src": "PIB (MoHFW)",
    "st": "report",
    "x": "Citing World Bank figures, the Ministry said about 49.6 crore people moved out of moderate poverty between 2011 and 2023 (poverty rate 57.7% to 16.1%). Government health expenditure rose from ₹1.30 lakh crore (2013–14) to ₹4.14 lakh crore (2023–24), per capita ₹1,042 to ₹2,959, while out-of-pocket expenditure fell from 64.2% to 42.7% of total health expenditure. PM-JAY figures: 14.19 crore hospital admissions, 50.19 crore Ayushman Cards (as of 11 December 2026), 39,758 empanelled hospitals; over 1.87 lakh Ayushman Arogya Mandirs."
+  },
+  {
+   "id": "2026-12-12-uhc-forum-health-compacts",
+   "cat": "global",
+   "dt": "2026-12-12",
+   "ex": "Universal health coverage, health financing, international health agencies (WHO, World Bank), SDG 3.8.",
+   "h": "Ten more countries announce National Health Compacts at UHC High-Level Forum in Tokyo",
+   "link": "https://www.worldbank.org/en/news/press-release/2026/12/12/ten-countries-announce-new-compacts-to-strengthen-health-systems",
+   "sig": "Shows countries being pushed towards domestic financing for UHC as donor aid shrinks.",
+   "src": "World Bank",
+   "st": "implementation update",
+   "x": "At the second UHC High-Level Forum in Tokyo (co-hosted by Japan, the World Bank Group and WHO), Armenia, Cameroon, Central African Republic, Côte d'Ivoire, Ghana (compact still under development), Kenya, Pakistan, Senegal, Tanzania and Tunisia announced National Health Compacts setting out health reform and investment commitments. World Bank Group health projects reached 742 million people as of September, toward a target of 1.5 billion by 2030. Development assistance for health outside government budgets fell 17% in low-income and 26% in lower-middle-income countries in 2025."
   },
   {
    "id": "2026-12-11-who-sepsis-guidelines",
