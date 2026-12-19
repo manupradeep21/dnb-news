@@ -1,11 +1,82 @@
 {
  "meta": {
-  "last": "2026-12-14",
-  "note": "1 new item today"
+  "last": "2026-12-19",
+  "note": "2 new items today"
  },
  "items": [
   {
-   "id": "2026-12-12-health-spending-poverty",
+   "cat": "global",
+   "dt": "2026-12-18",
+   "ex": "Influenza, COVID-19, RSV, acute respiratory infections, SARI/ILI surveillance, non-pharmaceutical interventions, vaccination policy.",
+   "h": "WHO issues first global guidance on integrated control of influenza, COVID-19 and RSV",
+   "link": "https://www.who.int/news-room/feature-stories/detail/new-who-guidance-to-support-integrated-prevention-and-control-of-respiratory-viruses",
+   "sig": "Signals a shift from disease-by-disease to integrated respiratory virus programmes, relevant to India's IDSP/IHIP SARI-ILI surveillance and adult and maternal vaccination policy.",
+   "src": "WHO",
+   "st": "new policy",
+   "x": "WHO has published 'National actions for seasonal influenza, COVID-19 and respiratory syncytial virus prevention and control', its first global resource on integrating vaccines, antivirals, and public health and social measures against these three viruses. It sets out priority actions for national stakeholders, international organizations and partners, urging countries to establish or strengthen national programmes adapted to their needs and resources. WHO plans to pilot the approach for influenza prevention and control in different country contexts in 2027.",
+   "id": "2026-12-18-who-integrated-respiratory-viruses"
+  },
+  {
+   "cat": "data",
+   "dt": "2026-12-17",
+   "ex": "Substance use/drug dependence epidemiology, NDDTC national survey methods (household survey, respondent-driven sampling), Nasha Mukt Bharat Abhiyaan, NAPDDR, Drug De-addiction Programme, mental health.",
+   "h": "India's largest National Drug Use Survey (NDUS2025) to start by January 2027; five poll-bound States to be covered later",
+   "link": "https://khanlist.com/story/indias-largest-drug-use-survey-to-begin-by-january-2027-41b222d8",
+   "sig": "The first national substance-use estimates since the 2017-18 survey (which found over 15 crore alcohol users) will give State- and district-level data to plan de-addiction services.",
+   "src": "The Hindu (via KhanList)",
+   "st": "implementation update",
+   "x": "The National Drug Use Survey 2025, run by AIIMS' National Drug Dependence Treatment Centre for the Ministry of Social Justice and Empowerment, is expected to sample about 20 lakh people and is likely to begin by January 2027; fieldwork in Punjab, Goa, Manipur, Uttarakhand and Uttar Pradesh will follow their Assembly elections, and the survey is already expected to miss its initial August 2027 deadline. It has two phases (a household 'health and lifestyle' survey and a respondent-driven survey of people with addiction), questionnaires in 18 languages, and will for the first time give targeted data on prison inmates, students and indigenous substance use and test the feasibility of wastewater testing. Under Nasha Mukt Bharat Abhiyaan plans, District De-Addiction Centres are to rise from 145 to 850 and Addiction Treatment Facilities from 154 to 500.",
+   "id": "2026-12-17-national-drug-use-survey"
+  },
+  {
+   "cat": "data",
+   "dt": "2026-12-17",
+   "ex": "Health information system, civil registration and vital statistics (CRS, MCCD, SRS), sources of health information, surveillance types, digital health (ABDM).",
+   "h": "WHO SCORE report: countries' health information systems have strengthened, but big gaps remain",
+   "link": "https://www.who.int/news/item/17-12-2026-who-global-assessment-reveals-stronger-health-information-systems",
+   "sig": "Civil registration, cause-of-death certification and routine data use are the foundation of surveillance and planning — the same weaknesses seen in India's CRS/MCCD coverage.",
+   "src": "WHO",
+   "st": "report",
+   "x": "WHO's second global SCORE assessment (Global report on health data systems and capacity, 2025) covers 145 countries, about 85% of the world's population. Among the 114 countries assessed in both 2020 and 2025, average capacity for counting births, deaths and causes of death rose from 54% to 74%, and capacity to review health-sector progress rose from 74% to 88%; 99% of countries report indicator-based surveillance. Only 5% of countries have sustainable capacity to use data for policy, only 23% have fully implemented electronic medical records across primary care and hospitals, and over 70% of low- and lower-middle-income countries do not report adequate medically certified cause-of-death data to the WHO Mortality Database.",
+   "id": "2026-12-17-who-score-health-data"
+  },
+  {
+   "cat": "global",
+   "dt": "2026-12-16",
+   "ex": "Malaria elimination and WHO certification criteria (3 years zero indigenous transmission), NCVBDC / National Framework for Malaria Elimination, prevention of re-establishment, cross-border malaria, migrant screening.",
+   "h": "WHO certifies Bhutan as malaria-free",
+   "link": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+   "sig": "A neighbouring country's elimination shows how cross-border collaboration with India and screening of migrant workers sustain malaria elimination — relevant to India's own 2030 elimination target.",
+   "src": "WHO news release",
+   "st": "completed",
+   "x": "WHO has certified Bhutan malaria-free; the country had nearly 40,000 cases at the peak of its burden in 1994, cases fell by more than 95% between 2006 and 2012, and the last indigenous case was in November 2021. WHO has now certified 48 countries and one territory as malaria-free; Bhutan is the fourth in the South-East Asia Region after Maldives, Sri Lanka and Timor-Leste. Bhutan has worked closely with India since 2019 on the roughly 699-km shared border, and all foreign workers are screened for malaria at border entry points.",
+   "id": "2026-12-16-bhutan-malaria-free"
+  },
+  {
+   "cat": "india",
+   "dt": "2026-12-15",
+   "ex": "RMNCH+A; SAANS (pneumonia); HBYC; RKSK and adolescent health; Anaemia Mukt Bharat; HPV vaccination and cervical cancer prevention; newborn screening; stillbirth and perinatal mortality surveillance",
+   "h": "Delhi launches six child, adolescent and women's health schemes plus stillbirth surveillance",
+   "link": "https://www.millenniumpost.in/delhi/delhi-govt-launches-six-health-schemes-focusing-on-newborns-womens-health-687080",
+   "sig": "These are state-level versions of national RMNCH+A components (SAANS, home-based young child care, RKSK, Anaemia Mukt Bharat, HPV), and the stillbirth surveillance programme adds review of perinatal deaths.",
+   "src": "Millennium Post",
+   "st": "new policy",
+   "x": "On 15 December 2026 the Delhi government launched six health initiatives: the Anmol scheme (free essential health screening for every newborn, in government and private hospitals), the SAANS pneumonia campaign for children, ASHA home visits for children up to three years, Disha Centres for adolescent health guidance, anaemia screening among women (starting with women employees, report due in January), and an HPV vaccination awareness campaign for adolescent girls run with the Education department. A Stillbirth Surveillance and Response Programme was announced alongside them to review the circumstances of stillbirths and identify preventive measures. The report gave no budget or coverage targets.",
+   "id": "2026-12-15-delhi-six-health-schemes"
+  },
+  {
+   "cat": "india",
+   "dt": "2026-12-14",
+   "ex": "NTEP and TB Mukt Bharat (active case finding, subclinical TB), UIP and U-WIN, HPV vaccine and cervical cancer elimination, AB PM-JAY, Ayushman Bharat Digital Mission, health care delivery in India.",
+   "h": "Health Ministry year-end review 2026: TB case finding, immunisation coverage, HPV vaccination and PM-JAY figures",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349453",
+   "sig": "A single official source of the latest programme figures for NTEP, UIP, HPV vaccination, PM-JAY and ABDM, ready for exam answers.",
+   "src": "PIB (MoHFW)",
+   "st": "report",
+   "x": "MoHFW's 'Initiatives & Achievements – 2026' review says that since December 2024 more than 26 crore vulnerable people were screened under the TB Mukt Bharat campaigns, detecting 49.7 lakh TB patients, including nearly 15.2 lakh without typical symptoms; the second 100-day campaign (launched 24 March 2026) covered 1.58 lakh villages and urban wards. Full immunisation coverage has stayed above 90% for 4 years and is 98% for April–October 2026, and over one crore eligible adolescent girls had received HPV vaccine by 1 December 2026 under the campaign launched on 28 February 2026. PM-JAY: about 50 crore Ayushman Cards (about 49.4% to women), 14.02 crore hospital admissions worth ₹2.18 lakh crore authorised and 39,728 empanelled hospitals (47% private); ABDM: more than 98 crore ABHAs and 131 crore linked health records as of 30 November 2026.",
+   "id": "2026-12-14-mohfw-year-end-review"
+  },
+  {
    "cat": "india",
    "dt": "2026-12-12",
    "ex": "Health financing, National Health Accounts, OOPE and catastrophic expenditure, PM-JAY, Ayushman Arogya Mandirs, NHM, UHC.",
@@ -14,10 +85,10 @@
    "sig": "Latest official figures on government health spending and OOPE, the main measures of financial protection under UHC.",
    "src": "PIB (MoHFW)",
    "st": "report",
-   "x": "Citing World Bank figures, the Ministry said about 49.6 crore people moved out of moderate poverty between 2011 and 2023 (poverty rate 57.7% to 16.1%). Government health expenditure rose from ₹1.30 lakh crore (2013–14) to ₹4.14 lakh crore (2023–24), per capita ₹1,042 to ₹2,959, while out-of-pocket expenditure fell from 64.2% to 42.7% of total health expenditure. PM-JAY figures: 14.19 crore hospital admissions, 50.19 crore Ayushman Cards (as of 11 December 2026), 39,758 empanelled hospitals; over 1.87 lakh Ayushman Arogya Mandirs."
+   "x": "Citing World Bank figures, the Ministry said about 49.6 crore people moved out of moderate poverty between 2011 and 2023 (poverty rate 57.7% to 16.1%). Government health expenditure rose from ₹1.30 lakh crore (2013–14) to ₹4.14 lakh crore (2023–24), per capita ₹1,042 to ₹2,959, while out-of-pocket expenditure fell from 64.2% to 42.7% of total health expenditure. PM-JAY figures: 14.19 crore hospital admissions, 50.19 crore Ayushman Cards (as of 11 December 2026), 39,758 empanelled hospitals; over 1.87 lakh Ayushman Arogya Mandirs.",
+   "id": "2026-12-12-health-spending-poverty"
   },
   {
-   "id": "2026-12-12-uhc-forum-health-compacts",
    "cat": "global",
    "dt": "2026-12-12",
    "ex": "Universal health coverage, health financing, international health agencies (WHO, World Bank), SDG 3.8.",
@@ -26,34 +97,10 @@
    "sig": "Shows countries being pushed towards domestic financing for UHC as donor aid shrinks.",
    "src": "World Bank",
    "st": "implementation update",
-   "x": "At the second UHC High-Level Forum in Tokyo (co-hosted by Japan, the World Bank Group and WHO), Armenia, Cameroon, Central African Republic, Côte d'Ivoire, Ghana (compact still under development), Kenya, Pakistan, Senegal, Tanzania and Tunisia announced National Health Compacts setting out health reform and investment commitments. World Bank Group health projects reached 742 million people as of September, toward a target of 1.5 billion by 2030. Development assistance for health outside government budgets fell 17% in low-income and 26% in lower-middle-income countries in 2025."
+   "x": "At the second UHC High-Level Forum in Tokyo (co-hosted by Japan, the World Bank Group and WHO), Armenia, Cameroon, Central African Republic, Côte d'Ivoire, Ghana (compact still under development), Kenya, Pakistan, Senegal, Tanzania and Tunisia announced National Health Compacts setting out health reform and investment commitments. World Bank Group health projects reached 742 million people as of September, toward a target of 1.5 billion by 2030. Development assistance for health outside government budgets fell 17% in low-income and 26% in lower-middle-income countries in 2025.",
+   "id": "2026-12-12-uhc-forum-health-compacts"
   },
   {
-   "id": "2026-12-11-who-sepsis-guidelines",
-   "cat": "global",
-   "dt": "2026-12-11",
-   "ex": "Sepsis, hospital infection control, AMR, emergency and critical care, quality of care, evidence-based guidelines (GRADE).",
-   "h": "WHO publishes guidelines on the clinical management of sepsis",
-   "link": "https://www.who.int/publications/i/item/9789240127418",
-   "sig": "Gives low- and middle-income countries, where WHO says the sepsis burden is highest, a standard for early sepsis care.",
-   "src": "WHO",
-   "st": "new policy",
-   "x": "WHO released evidence-based guidelines, developed with GRADE methodology, for adults and children with sepsis and septic shock. They focus on the first 48 hours of inpatient care: IV fluids, circulation monitoring, vasopressors, blood transfusion and selected adjunctive treatments. They are written for resource-limited settings, from primary health care to critical care."
-  },
-  {
-   "id": "2026-12-11-who-health-financing",
-   "cat": "global",
-   "dt": "2026-12-11",
-   "ex": "Health financing, UHC, National Health Accounts, OOPE.",
-   "h": "WHO report: high-income countries spend over 300 times more on health per person than low-income countries",
-   "link": "https://who.int/news/item/11-12-2026-high-income-countries-spend-over-300-times-more-on-health-per-person-than-low-income-countries-new-who-report",
-   "sig": "Public financing and out-of-pocket spending are the core levers of financial protection.",
-   "src": "WHO",
-   "st": "report",
-   "x": "A new WHO report warns that a widening gap in public financing for health, worsened by cuts in international aid, puts progress towards universal health coverage at risk. Released ahead of UHC Day (12 December 2026), theme 'Affordable health care, right here, right now!'"
-  },
-  {
-   "id": "2026-12-11-drc-ebola-13000",
    "cat": "outbreak",
    "dt": "2026-12-11",
    "ex": "Ebola/viral haemorrhagic fevers, case fatality rate, outbreak investigation, IHR 2005 and PHEIC, point-of-entry surveillance, health in humanitarian emergencies.",
@@ -62,10 +109,34 @@
    "sig": "Shows how conflict and attacks on health facilities can defeat outbreak control, and keeps Ebola on India's point-of-entry screening and IHR preparedness agenda.",
    "src": "UN News",
    "st": "outbreak alert",
-   "x": "Congolese health authorities have recorded 13,037 confirmed cases and 6,495 deaths since the outbreak began in May 2026, a case fatality rate of nearly 50%. Over 80 new cases were reported in 24 hours (41 North Kivu, 39 Ituri, 1 Tshopo); Ituri and North Kivu account for 98% of new infections and 94% of all cases, while 19 health zones have gone 42 days or more without a new case. WHO Director-General Tedros called for a six-month humanitarian truce, saying insecurity, more than funding or vaccines, is now the main obstacle to containment."
+   "x": "Congolese health authorities have recorded 13,037 confirmed cases and 6,495 deaths since the outbreak began in May 2026, a case fatality rate of nearly 50%. Over 80 new cases were reported in 24 hours (41 North Kivu, 39 Ituri, 1 Tshopo); Ituri and North Kivu account for 98% of new infections and 94% of all cases, while 19 health zones have gone 42 days or more without a new case. WHO Director-General Tedros called for a six-month humanitarian truce, saying insecurity, more than funding or vaccines, is now the main obstacle to containment. Update 17 December (WHO news release): as of 14 December the DRC's National Institute of Public Health reported 13,346 confirmed cases, 6,678 deaths (CFR 50%) and 3,760 recoveries across eight provinces; 138 attacks on health care have been reported since the 15 May declaration, causing seven deaths and 42 injuries, and six in ten Ebola deaths occur outside treatment centres. The Tumaini vaccine trial (two candidates) has enrolled more than 530 participants, and the outbreak remains a public health emergency of international concern (https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola).",
+   "id": "2026-12-11-drc-ebola-13000"
   },
   {
-   "id": "2026-12-09-nipah-telangana",
+   "cat": "global",
+   "dt": "2026-12-11",
+   "ex": "Health financing, UHC, National Health Accounts, OOPE.",
+   "h": "WHO report: high-income countries spend over 300 times more on health per person than low-income countries",
+   "link": "https://who.int/news/item/11-12-2026-high-income-countries-spend-over-300-times-more-on-health-per-person-than-low-income-countries-new-who-report",
+   "sig": "Public financing and out-of-pocket spending are the core levers of financial protection.",
+   "src": "WHO",
+   "st": "report",
+   "x": "A new WHO report warns that a widening gap in public financing for health, worsened by cuts in international aid, puts progress towards universal health coverage at risk. Released ahead of UHC Day (12 December 2026), theme 'Affordable health care, right here, right now!'",
+   "id": "2026-12-11-who-health-financing"
+  },
+  {
+   "cat": "global",
+   "dt": "2026-12-11",
+   "ex": "Sepsis, hospital infection control, AMR, emergency and critical care, quality of care, evidence-based guidelines (GRADE).",
+   "h": "WHO publishes guidelines on the clinical management of sepsis",
+   "link": "https://www.who.int/publications/i/item/9789240127418",
+   "sig": "Gives low- and middle-income countries, where WHO says the sepsis burden is highest, a standard for early sepsis care.",
+   "src": "WHO",
+   "st": "new policy",
+   "x": "WHO released evidence-based guidelines, developed with GRADE methodology, for adults and children with sepsis and septic shock. They focus on the first 48 hours of inpatient care: IV fluids, circulation monitoring, vasopressors, blood transfusion and selected adjunctive treatments. They are written for resource-limited settings, from primary health care to critical care.",
+   "id": "2026-12-11-who-sepsis-guidelines"
+  },
+  {
    "cat": "outbreak",
    "dt": "2026-12-09",
    "ex": "Nipah virus, outbreak investigation steps, contact tracing, One Health, IDSP/IHIP response.",
@@ -74,10 +145,10 @@
    "sig": "First Nipah outbreak in Telangana, with a new suspected route (palm toddy) — a live example of zoonotic spillover, contact tracing and hospital infection control.",
    "src": "Telangana Today (Telangana DPHFW bulletin)",
    "st": "outbreak alert",
-   "x": "Telangana's public health directorate reported six confirmed Nipah cases, including five deaths, in Jagtial and Karimnagar districts by 9 December, one of them a health worker. Palm toddy possibly contaminated by fruit bats at a gathering in Jagtial last month is the suspected source. Update 12 December (state bulletin): a seventh case was confirmed, a woman in institutional quarantine in Karimnagar since 8 December; no new deaths were reported that day. 307 people have been tested (300 negative), and 579 contacts are under surveillance (299 home quarantine, 280 hospital isolation). A central outbreak response team and a mobile laboratory near Hyderabad have been deployed. Update 13 December: Haryana is investigating the deaths of three Sirsa residents who fell ill on 8 December while returning from Kagaznagar, Telangana; all 19 samples tested in Sirsa were negative for Nipah and no Nipah infection has been confirmed in Haryana, which has issued an advisory and set up district control rooms and helplines (The News Minute)."
+   "x": "Telangana's public health directorate reported six confirmed Nipah cases, including five deaths, in Jagtial and Karimnagar districts by 9 December, one of them a health worker. Palm toddy possibly contaminated by fruit bats at a gathering in Jagtial last month is the suspected source. Update 12 December (state bulletin): a seventh case was confirmed, a woman in institutional quarantine in Karimnagar since 8 December; no new deaths were reported that day. A central outbreak response team and a mobile laboratory near Hyderabad have been deployed. Update 13 December: Haryana is investigating the deaths of three Sirsa residents who fell ill on 8 December while returning from Kagaznagar, Telangana; all 19 samples tested in Sirsa were negative for Nipah and no Nipah infection has been confirmed in Haryana, which has issued an advisory and set up district control rooms and helplines (The News Minute). Update 14 December (state bulletin): all 56 samples tested that day were negative, the third consecutive day with no new case; cumulatively 438 people have been tested (431 negative, 7 positive), with 299 people in home quarantine and 280 in hospital isolation (Siasat; The Hans India). Update 16 December (state bulletin): all 36 samples tested that day were negative and no new cases or deaths were reported; cumulatively 515 samples have been tested (508 negative, 7 positive), with 213 people in home quarantine and 276 in hospital isolation; 61 low-risk contacts completed home isolation and 4 high-risk contacts completed institutional quarantine. Toddy-tapping curbs in Jagtial and Karimnagar have been relaxed, and the public advisory now warns against unsafe or contaminated toddy (Telangana Today).",
+   "id": "2026-12-09-nipah-telangana"
   },
   {
-   "id": "2026-12-09-stem-cell-autism",
    "cat": "india",
    "dt": "2026-12-09",
    "ex": "Medical ethics, regulation of clinical research, autism.",
@@ -86,10 +157,10 @@
    "sig": "Regulation of unproven therapies and patient safety.",
    "src": "Deccan Herald",
    "st": "new policy",
-   "x": "A public notice requires identification and registration of facilities and people who received stem-cell therapy for autism spectrum disorder before 30 January 2026, with medical records preserved. Registration is not approval of the therapy as routine care."
+   "x": "A public notice requires identification and registration of facilities and people who received stem-cell therapy for autism spectrum disorder before 30 January 2026, with medical records preserved. Registration is not approval of the therapy as routine care.",
+   "id": "2026-12-09-stem-cell-autism"
   },
   {
-   "id": "2026-12-09-world-malaria-report",
    "cat": "data",
    "dt": "2026-12-09",
    "ex": "Malaria epidemiology, NCVBDC, elimination framework.",
@@ -98,10 +169,10 @@
    "sig": "Latest global baseline for malaria elimination targets, including India's 2030 goal.",
    "src": "WHO",
    "st": "report",
-   "x": "WHO estimates 287 million malaria cases and 634,000 deaths worldwide in 2025; children under 5 accounted for about 73% of deaths. Conflicts, extreme weather, biological threats and financing gaps are slowing progress."
+   "x": "WHO estimates 287 million malaria cases and 634,000 deaths worldwide in 2025; children under 5 accounted for about 73% of deaths. Conflicts, extreme weather, biological threats and financing gaps are slowing progress.",
+   "id": "2026-12-09-world-malaria-report"
   },
   {
-   "id": "2026-12-08-swasthya-sangam",
    "cat": "india",
    "dt": "2026-12-08",
    "ex": "Human resources for health, ABDM registries.",
@@ -110,10 +181,10 @@
    "sig": "Builds the health workforce registry under the NCAHP Act and the digital health ecosystem.",
    "src": "DD India",
    "st": "implementation update",
-   "x": "The Union Health Minister launched a digital system to register allied and healthcare professionals, reported to cover about 40 lakh workers."
+   "x": "The Union Health Minister launched a digital system to register allied and healthcare professionals, reported to cover about 40 lakh workers.",
+   "id": "2026-12-08-swasthya-sangam"
   },
   {
-   "id": "2026-12-08-who-wash-lives",
    "cat": "global",
    "dt": "2026-12-08",
    "ex": "Environmental sanitation, diarrhoeal disease, Swachh Bharat, Jal Jeevan Mission.",
@@ -122,10 +193,10 @@
    "sig": "Evidence for WASH as a core public health intervention.",
    "src": "WHO",
    "st": "report",
-   "x": "WHO reports that WASH improvements have saved an estimated 3.8 million lives since 2000, while the most vulnerable still bear the greatest burden."
+   "x": "WHO reports that WASH improvements have saved an estimated 3.8 million lives since 2000, while the most vulnerable still bear the greatest burden.",
+   "id": "2026-12-08-who-wash-lives"
   },
   {
-   "id": "2026-12-02-namibia-trachoma",
    "cat": "global",
    "dt": "2026-12-02",
    "ex": "Trachoma, SAFE strategy, NPCBVI, NTD elimination.",
@@ -134,7 +205,8 @@
    "sig": "Shows the SAFE strategy working towards global NTD targets.",
    "src": "WHO",
    "st": "completed",
-   "x": "WHO validated Namibia's elimination of trachoma as a public health problem. India received the same validation in October 2024."
+   "x": "WHO validated Namibia's elimination of trachoma as a public health problem. India received the same validation in October 2024.",
+   "id": "2026-12-02-namibia-trachoma"
   }
  ]
 }
